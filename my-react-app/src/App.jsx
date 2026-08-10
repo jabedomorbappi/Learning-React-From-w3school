@@ -3,6 +3,7 @@ import Data1 from './Data1';
 import Object1 from './Object1';
 import Garage from './Garage';
 import Destructing from './Destructing';
+import Forms from './ReactFroms/Forms';
 import './App.css';
 
 
@@ -28,6 +29,7 @@ function App() {
 
 
       <Destructing />
+      <Forms />
 
     </div>
   );
